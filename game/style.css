@@ -1,0 +1,6 @@
+html, body { margin: 0; padding: 0; background: #14101c; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#stage-wrap { width: min(1280px, 100vw); }
+#game { display: block; width: 100%; height: auto; background: #1c1426; border-radius: 6px; }
+#help { display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; padding: 8px 4px 0; color: #cfc4e8; font-size: 13px; line-height: 1.5; }
+#help b { color: #ffd166; }
